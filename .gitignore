@@ -1,0 +1,11 @@
+# Stitch assets (not needed for production)
+stitch_screenshot.png
+stitch_code.html
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
